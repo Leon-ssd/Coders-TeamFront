@@ -102,7 +102,7 @@ export const CLUB_CONFIG: ClubConfig = {
     name: "Coders-Team",
     tagline: "Club de Algoritmia ICPC",
     university: "Ingeniería de Sistemas & Carreras Afines",
-    sponsorName: "CodeRoad",
+    sponsorName: "UPDS",
     sponsorTagline: "Auspiciador oficial del ICPC a nivel Bolivia",
     logoPath: "/images/logo-coders-team.png",
     whatsappNumber: "59170234504",

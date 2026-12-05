@@ -58,12 +58,12 @@ export function HeroSection() {
           <div className="space-y-6 lg:col-span-6">
             <div className="inline-flex flex-wrap items-center gap-2 rounded-full border border-[#38bdf8]/35 bg-[#1a2a41]/70 px-3.5 py-1.5 text-xs font-semibold text-[#38bdf8]">
               <Trophy className="h-3.5 w-3.5 text-[#f59e0b]" aria-hidden="true" />
-              <span>ICPC · {CLUB_CONFIG.identity.name}</span>
+              <span> {CLUB_CONFIG.identity.name}</span>
               <span className="text-white/30" aria-hidden="true">
                 |
               </span>
               <span className="text-[#cbd5e1]">
-                Respaldado por {CLUB_CONFIG.identity.sponsorName}
+                 {CLUB_CONFIG.identity.sponsorName}
               </span>
             </div>
 
